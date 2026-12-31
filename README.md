@@ -11,6 +11,7 @@
 <p align="center">
   <a href="https://huggingface.co/inclusionAI/GroovaMusic"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Model-FFD21E" alt="Hugging Face model"></a>
   <a href="https://www.inclusion-ai.org/GroovaMusic/"><img src="https://img.shields.io/badge/Web%20Demo-Listen-2ea44f" alt="Web demo"></a>
+  <a href="https://arxiv.org/pdf/2612.48515"><img src="https://img.shields.io/badge/arXiv-2612.48515-b31b1b?logo=arxiv&amp;logoColor=white" alt="arXiv: 2612.48515"></a>
 </p>
 
 ## 🎧 Overview
