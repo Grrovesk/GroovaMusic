@@ -154,3 +154,15 @@ report. The full citation will be available here when the report is published.
 }
 ```
 -->
+
+## 📫 Contact
+
+Share your tracks, compare prompts, and swap tips with other creators in our **GroovaMusic WeChat group**.
+
+We welcome your questions, comments, and suggestions for improving GroovaMusic.
+
+Scan the QR code below with WeChat to join.
+
+<p align="center">
+  <img src="./assets/wechat-group.png" width="360" alt="QR code to join the GroovaMusic WeChat group">
+</p>
