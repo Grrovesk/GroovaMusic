@@ -11,6 +11,7 @@
 <p align="center">
   <a href="https://huggingface.co/inclusionAI/GroovaMusic"><img src="https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Model-FFD21E" alt="Hugging Face model"></a>
   <a href="https://www.inclusion-ai.org/GroovaMusic/"><img src="https://img.shields.io/badge/Web%20Demo-Listen-2ea44f" alt="Web demo"></a>
+  <a href="https://arxiv.org/pdf/2612.48515"><img src="https://img.shields.io/badge/arXiv-2612.48515-b31b1b?logo=arxiv&amp;logoColor=white" alt="arXiv: 2612.48515"></a>
 </p>
 
 ## 🎧 Overview
@@ -120,6 +121,10 @@ We thank the teams behind [VoxCPM](https://github.com/OpenBMB/VoxCPM),
 [Qwen2.5](https://github.com/QwenLM/Qwen3/tree/v2.5), and
 [Transformers](https://github.com/huggingface/transformers).
 
+We also thank the [MSVAE](https://github.com/ASLP-lab/MSVAE) team for their
+work on continuous music representations. Producer uses the MSVAE decoder
+to turn acoustic patches into 48 kHz stereo audio.
+
 </div>
 
 ## 📑 License
@@ -139,21 +144,48 @@ and their respective terms.
 
 <div align="justify">
 
-If you use Producer in your research, please cite the GroovaMusic technical
-report. The full citation will be available here when the report is published.
+If you use GroovaMusic or its Producer model in your research, please cite
+the [GroovaMusic technical report](https://arxiv.org/abs/2612.48515).
+If your work also builds on [GroovaScore](https://arxiv.org/abs/2612.11348)
+or [MSVAE](https://arxiv.org/abs/2610.17187), please cite the corresponding
+papers below.
 
 </div>
 
-<!-- Replace the placeholders and uncomment the BibTeX entry before release.
 ```bibtex
-@misc{groovamusic2026,
-  title  = {GroovaMusic: An End-to-End Music Generation Agent Built Around a Stable Autoregressive Model with Continuous Representations},
-  author = {REPLACE_WITH_AUTHORS},
-  year   = {2026},
-  url    = {REPLACE_WITH_REPORT_URL}
+@misc{cui2026groovamusic,
+  title         = {{GroovaMusic}: An End-to-End Music Generation Agent Built Around a Stable Autoregressive Text-to-Music Model with Continuous Representations},
+  author        = {Zhiyu Cui and Guobin Ma and Yiyuan Peng and Ruian Tie and Lifang Wang and Xinda Wu and Haoyu Wang and Fangqing Teng and Huan Wang and Guochen Yu and Yuan Zhou and Jinjie Gu and Wei Cai and Xie Chen and Shuai Wang and Lei Xie and Pengcheng Zhu},
+  year          = {2026},
+  eprint        = {2612.48515},
+  archivePrefix = {arXiv},
+  primaryClass  = {eess.AS},
+  doi           = {10.48550/arXiv.2612.48515},
+  url           = {https://arxiv.org/abs/2612.48515}
+}
+
+@misc{wu2026groovascore,
+  title         = {{GroovaScore}: A Benchmark for Music Aesthetic Evaluation of Human-Created and {AI}-Generated Vocal and Instrumental Music},
+  author        = {Xinda Wu and Haoyu Wang and Fangqing Teng and Zhiyu Cui and Chenyang Yang and Yiyuan Peng and Lifang Wang and Guobin Ma and Guochen Yu and Yuan Zhou and Jinjie Gu and Huan Wang and Pengcheng Zhu},
+  year          = {2026},
+  eprint        = {2612.11348},
+  archivePrefix = {arXiv},
+  primaryClass  = {cs.SD},
+  doi           = {10.48550/arXiv.2612.11348},
+  url           = {https://arxiv.org/abs/2612.11348}
+}
+
+@misc{ma2026msvae,
+  title         = {{MSVAE}: Rethinking Musical Semantics in Continuous Latent Spaces},
+  author        = {Guobin Ma and Yuepeng Jiang and Dake Guo and Huakang Chen and Yuan Zhou and Lingxin Xiong and Wenkai Cheng and Jingbin Hu and Hanke Xie and Chunbo Hao and Wenhao Li and Ziqian Ning and Jixun Yao and Jian Zhao and Zhonglin Jiang and Yong Chen and Lei Xie and Pengcheng Zhu},
+  year          = {2026},
+  eprint        = {2610.17187},
+  archivePrefix = {arXiv},
+  primaryClass  = {eess.AS},
+  doi           = {10.48550/arXiv.2610.17187},
+  url           = {https://arxiv.org/abs/2610.17187}
 }
 ```
--->
 
 ## 📫 Contact
 
