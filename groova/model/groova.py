@@ -2,6 +2,7 @@
 
 import json
 import math
+import os
 import warnings
 from collections.abc import Generator
 
@@ -129,9 +130,10 @@ class GroovaModel(nn.Module):
         del state
         model.msvae = msvae
         model.to(device).eval()
-        model.feat_decoder.estimator = torch.compile(
-            model.feat_decoder.estimator, mode="reduce-overhead"
-        )
+        if os.environ.get("GROOVA_DISABLE_TORCH_COMPILE") != "1":
+            model.feat_decoder.estimator = torch.compile(
+                model.feat_decoder.estimator, mode="reduce-overhead"
+            )
         return model
 
     def _dtype(self):
