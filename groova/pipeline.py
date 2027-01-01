@@ -30,14 +30,36 @@ class GroovaMusic:
     def last_abc_tokens(self):
         return list(self.model.last_abc_tokens)
 
-    def generate(self, style_prompt: str, lyrics: str, *, cot: bool = False) -> torch.Tensor:
+    def generate(
+        self,
+        style_prompt: str,
+        lyrics: str,
+        *,
+        cot: bool = False,
+        max_len: int = 2500,
+        inference_timesteps: int = 40,
+    ) -> torch.Tensor:
         return self.model.generate(
-            target_lyrics=lyrics, natural_prompt=style_prompt, cot=cot
+            target_lyrics=lyrics,
+            natural_prompt=style_prompt,
+            cot=cot,
+            max_len=max_len,
+            inference_timesteps=inference_timesteps,
         )
 
     def generate_stream(
-        self, style_prompt: str, lyrics: str, *, cot: bool = False
+        self,
+        style_prompt: str,
+        lyrics: str,
+        *,
+        cot: bool = False,
+        max_len: int = 2500,
+        inference_timesteps: int = 40,
     ) -> Generator[tuple[torch.Tensor, bool], None, None]:
         return self.model.generate_streaming(
-            target_lyrics=lyrics, natural_prompt=style_prompt, cot=cot
+            target_lyrics=lyrics,
+            natural_prompt=style_prompt,
+            cot=cot,
+            max_len=max_len,
+            inference_timesteps=inference_timesteps,
         )
